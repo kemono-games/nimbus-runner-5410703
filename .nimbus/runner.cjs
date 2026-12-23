@@ -19829,11 +19829,7 @@ var RUNNERS = [
   ),
   ...group(["windows-11-arm", "windows-11-vs2026-arm"], "windows", "arm64"),
   ...group(["macos-15-intel", "macos-26-intel"], "macos", "x64"),
-  ...group(
-    ["macos-latest", "macos-14", "macos-15", "macos-26", "xcode-27"],
-    "macos",
-    "arm64"
-  ),
+  ...group(["macos-latest", "macos-15", "macos-26", "xcode-27"], "macos", "arm64"),
   {
     label: "ubuntu-slim",
     os: "linux",
